@@ -1,0 +1,131 @@
+{
+  "pipeline": [
+    "discover",
+    "extract",
+    "params",
+    "draft",
+    "audit",
+    "assemble"
+  ],
+  "params_sourced": 37,
+  "params_blocked": 4,
+  "claims": 60,
+  "gaps": 0,
+  "audit_total": 15,
+  "audit_errors": 0,
+  "audit_warnings": 0,
+  "audit_rows": [
+    {
+      "name": "COVER_SIX",
+      "ok": true,
+      "detail": "written=['controls', 'datasets', 'params', 'repro_limits', 'setup', 'steps'] missing-with-gap-note=[]",
+      "severity": "error"
+    },
+    {
+      "name": "NUMBERS_TRACED",
+      "ok": true,
+      "detail": "40 literals, 0 uncovered",
+      "severity": "error"
+    },
+    {
+      "name": "CLAIM_LOCATORS_RESOLVE",
+      "ok": true,
+      "detail": "60 claims checked",
+      "severity": "error"
+    },
+    {
+      "name": "CLAIMS_QUOTE_MATERIAL",
+      "ok": true,
+      "detail": "60 round-trips",
+      "severity": "error"
+    },
+    {
+      "name": "NO_BLOCKED_VALUES_IN_PROSE",
+      "ok": true,
+      "detail": "4 blocked rows",
+      "severity": "error"
+    },
+    {
+      "name": "STEPS_ORDERED",
+      "ok": true,
+      "detail": "6 steps, contiguous=True, with-fields=6/6",
+      "severity": "error"
+    },
+    {
+      "name": "SETUP_SEPARATED",
+      "ok": true,
+      "detail": "env subsection=True conditions subsection=True",
+      "severity": "error"
+    },
+    {
+      "name": "REPRO_COMPLETE",
+      "ok": true,
+      "detail": "items=['代码版本', '环境', '命令', '随机种子', '数据获取', '重复次数'] missing=none",
+      "severity": "error"
+    },
+    {
+      "name": "LIMITS_CONCRETE",
+      "ok": true,
+      "detail": "4 material-quoted limitations",
+      "severity": "error"
+    },
+    {
+      "name": "BASELINE_VERSIONED",
+      "ok": true,
+      "detail": "3/3 control statements quoted with locator",
+      "severity": "error"
+    },
+    {
+      "name": "GAPS_EXPLICIT",
+      "ok": true,
+      "detail": "block=True confirmations=2 gaps=0",
+      "severity": "error"
+    },
+    {
+      "name": "PARAM_LOCATORS_RESOLVE",
+      "ok": true,
+      "detail": "41 rows",
+      "severity": "error"
+    },
+    {
+      "name": "DATASET_SPEC",
+      "ok": true,
+      "detail": "fields=['下载', '划分', '名称', '版本', '版本说明', '规模', '许可', '预处理'] missing=none section-present=True",
+      "severity": "error"
+    },
+    {
+      "name": "OUTPUTS_WRITTEN",
+      "ok": true,
+      "detail": "4 artefacts",
+      "severity": "error"
+    },
+    {
+      "name": "MARKDOWN_SHAPE",
+      "ok": true,
+      "detail": "sections=[1, 2, 3, 4, 5, 6, 7] table-cols=[8]",
+      "severity": "error"
+    }
+  ],
+  "actions": [
+    {
+      "step": "discover",
+      "note": "6 material files"
+    },
+    {
+      "step": "extract",
+      "note": "41 params, 6 steps, 4 limits"
+    },
+    {
+      "step": "params",
+      "note": "37 sourced / 4 blocked"
+    },
+    {
+      "step": "draft",
+      "note": "60 claims, 0 gaps"
+    },
+    {
+      "step": "audit",
+      "note": "15 checks, 0 error, 0 warning"
+    }
+  ]
+}

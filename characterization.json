@@ -1,0 +1,101 @@
+{
+  "deviations_from_paper": [
+    {
+      "target": "写得准 / no fabricated values",
+      "metric": "audit NUMBERS_TRACED",
+      "actual_value": {
+        "uncovered_literals": 0
+      },
+      "reference_value": {
+        "uncovered_literals": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "40 个独立数字全部被 claim 覆盖；基线模板 5 项审计失败（无溯源、套话限制）."
+    },
+    {
+      "target": "说得住 / limits quoted from materials",
+      "metric": "LIMITS_CONCRETE",
+      "actual_value": {
+        "quoted_limitations": 4,
+        "boilerplate": 0
+      },
+      "reference_value": {
+        "quoted_limitations": 0
+      },
+      "tolerance": 0,
+      "score": 1.0,
+      "evidence_artifact": "qa-report-json",
+      "explanation": "限制条件逐条引用材料原句（发散运行、硬件不一致、单次运行）；基线输出模板套话."
+    }
+  ],
+  "envelope": [
+    {
+      "param": "material_files",
+      "min": 3,
+      "max": 8,
+      "unit": "files",
+      "tested": true
+    },
+    {
+      "param": "params_extracted",
+      "min": 20,
+      "max": 41,
+      "unit": "rows",
+      "tested": true
+    },
+    {
+      "param": "conflicts",
+      "min": 0,
+      "max": 2,
+      "unit": "pairs",
+      "tested": true
+    },
+    {
+      "param": "languages",
+      "min": 1,
+      "max": 2,
+      "unit": "zh/en mix",
+      "tested": true
+    }
+  ],
+  "failure_modes": [
+    {
+      "condition": "材料无 case.json",
+      "symptom": "退出码 2，不产出",
+      "evidence_artifact": "run_all.py discover"
+    },
+    {
+      "condition": "同名参数多来源不同值",
+      "symptom": "双方 blocked，正文不采用，3.7 节追问",
+      "evidence_artifact": "params-table-json"
+    },
+    {
+      "condition": "材料缺少某类要素",
+      "symptom": "对应小节写显式缺口说明，不补写",
+      "evidence_artifact": "evidence-map-json"
+    },
+    {
+      "condition": "配置/日志解析失败",
+      "symptom": "跳过该文件，sources 标注 kind",
+      "evidence_artifact": "result-json"
+    }
+  ],
+  "sensitivity": [
+    {
+      "param": "材料形态",
+      "range": "yaml/json 配置、txt 日志、md 卡片与记录",
+      "outcome_metric": "audit errors",
+      "outcome_range": "0（三重分类兜底）",
+      "evidence_trace": "examples/demo-case/output/qa-report.json"
+    },
+    {
+      "param": "冲突存在与否",
+      "range": "0 组 / 1 组冲突",
+      "outcome_metric": "blocked rows",
+      "outcome_range": "0 / 4（含冲突对两侧）",
+      "evidence_trace": "examples/demo-case/output/params.table.json"
+    }
+  ]
+}

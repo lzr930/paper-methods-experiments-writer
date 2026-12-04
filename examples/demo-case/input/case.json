@@ -1,0 +1,19 @@
+{
+  "case_id": "demo-graphqa-compact-2026",
+  "topic": "方法与实验章节写作",
+  "section": "方法与实验",
+  "audience": "审稿人与复现者",
+  "brief": "本节由实验材料逐条还原；每个数值可经参数表回溯到来源定位，材料冲突与缺口显式标注。",
+  "output_contract": {
+    "manuscript": "可编辑的章节草稿（Markdown），覆盖六类要素",
+    "parameter_table": "参数表：名称、取值、单位、作用对象、来源定位",
+    "evidence_map": "事实与来源映射：逐条 claim 可回溯",
+    "boundaries": "版本与边界：缺口、冲突、需人工确认项",
+    "qa_report": "运行与质量报告"
+  },
+  "constraints": {
+    "no_fabricated_values": true,
+    "conflicts_require_confirmation": true,
+    "language": "zh"
+  }
+}

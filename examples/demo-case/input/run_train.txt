@@ -1,0 +1,12 @@
+[2026-03-02 09:14:02] run start run_id=20260302-a seed=20260214
+[2026-03-02 09:14:07] override lr: 0.0001 (sweep winner over {0.0003, 0.0001, 0.00005})
+[2026-03-02 09:14:08] device: 1x nvidia rtx a6000 (48 gb)
+epoch 1/60 train_loss=1.844 val_f1=0.412
+epoch 10/60 train_loss=0.913 val_f1=0.664
+epoch 41/60 train_loss=0.402 val_f1=0.811
+epoch 49/60 train_loss=0.388 val_f1=0.794
+early stop at epoch 49 (patience 8)
+best val_f1=0.811 @ epoch 41
+eval on test: em=0.542 f1=0.726
+wall time 6h 12m
+[2026-03-02 15:26:40] run end exit=0

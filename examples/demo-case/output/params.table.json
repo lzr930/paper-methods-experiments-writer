@@ -1,0 +1,451 @@
+{
+  "rows": [
+    {
+      "name": "data.dataset",
+      "short": "dataset",
+      "value": "graphqa-mix",
+      "unit": "",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@17-17",
+      "status": "sourced"
+    },
+    {
+      "name": "data.max_nodes",
+      "short": "max_nodes",
+      "value": "500",
+      "unit": "",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@22-22",
+      "status": "sourced"
+    },
+    {
+      "name": "data.test_ratio",
+      "short": "test_ratio",
+      "value": "0.2",
+      "unit": "ratio",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@21-21",
+      "status": "sourced"
+    },
+    {
+      "name": "data.text_encoder",
+      "short": "text_encoder",
+      "value": "sentence-bert-base",
+      "unit": "",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@23-23",
+      "status": "sourced"
+    },
+    {
+      "name": "data.train_ratio",
+      "short": "train_ratio",
+      "value": "0.7",
+      "unit": "ratio",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@19-19",
+      "status": "sourced"
+    },
+    {
+      "name": "data.val_ratio",
+      "short": "val_ratio",
+      "value": "0.1",
+      "unit": "ratio",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@20-20",
+      "status": "sourced"
+    },
+    {
+      "name": "data.version",
+      "short": "version",
+      "value": "v1.3",
+      "unit": "",
+      "target": "data",
+      "source_kind": "config",
+      "locator": "train@18-18",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.下载",
+      "short": "下载",
+      "value": "python scripts/download.py --dataset graphqa-mix --version v1.3",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@8-8",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.划分",
+      "short": "划分",
+      "value": "0.7 / 0.1 / 0.2（train / val / test，按随机种子 20260214 划分）",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@6-6",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.名称",
+      "short": "名称",
+      "value": "graphqa-mix",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@3-3",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.版本",
+      "short": "版本",
+      "value": "v1.3",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@4-4",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.版本说明",
+      "short": "版本说明",
+      "value": "v1.2 与 v1.3 的差异为问答模板去重；论文全部结果基于 v1.3",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@10-10",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.规模",
+      "short": "规模",
+      "value": "48000 questions / 12000 graphs",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@5-5",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.许可",
+      "short": "许可",
+      "value": "cc-by-4.0",
+      "unit": "",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@9-9",
+      "status": "sourced"
+    },
+    {
+      "name": "dataset.预处理",
+      "short": "预处理",
+      "value": "文本截断 256 tokens；图截断 max_nodes 500；去重后入库",
+      "unit": "tokens",
+      "target": "data",
+      "source_kind": "dataset_card",
+      "locator": "dataset@7-7",
+      "status": "sourced"
+    },
+    {
+      "name": "env.commit",
+      "short": "commit",
+      "value": "8f4c21e (github.com/lab/graphqa, tag paper-v1)",
+      "unit": "",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@8-8",
+      "status": "sourced"
+    },
+    {
+      "name": "env.cuda",
+      "short": "cuda",
+      "value": "12.1",
+      "unit": "",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@5-5",
+      "status": "sourced"
+    },
+    {
+      "name": "env.gpu",
+      "short": "gpu",
+      "value": "nvidia rtx a6000 (48 gb)",
+      "unit": "GB",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@6-6",
+      "status": "sourced"
+    },
+    {
+      "name": "env.os",
+      "short": "os",
+      "value": "ubuntu 22.04",
+      "unit": "",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@7-7",
+      "status": "sourced"
+    },
+    {
+      "name": "env.python",
+      "short": "python",
+      "value": "3.11.9",
+      "unit": "",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@2-2",
+      "status": "sourced"
+    },
+    {
+      "name": "env.torch",
+      "short": "torch",
+      "value": "2.3.1+cu121",
+      "unit": "",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@3-3",
+      "status": "sourced"
+    },
+    {
+      "name": "env.torch-geometric",
+      "short": "torch-geometric",
+      "value": "2.5.3",
+      "unit": "",
+      "target": "environment",
+      "source_kind": "environment",
+      "locator": "env@4-4",
+      "status": "sourced"
+    },
+    {
+      "name": "eval.baseline",
+      "short": "baseline",
+      "value": "gat-full-v2.1",
+      "unit": "",
+      "target": "eval",
+      "source_kind": "config",
+      "locator": "train@26-26",
+      "status": "sourced"
+    },
+    {
+      "name": "eval.eval_gpu",
+      "short": "eval_gpu",
+      "value": "nvidia rtx a6000 (48 gb)",
+      "unit": "GB",
+      "target": "eval",
+      "source_kind": "record",
+      "locator": "eval@5-5",
+      "status": "sourced"
+    },
+    {
+      "name": "eval.metrics",
+      "short": "metrics",
+      "value": "em, f1（exact match 与 token-level F1）",
+      "unit": "tokens",
+      "target": "eval",
+      "source_kind": "record",
+      "locator": "eval@3-3",
+      "status": "conflict",
+      "conflict_with": [
+        "eval.metrics=[\"em\", \"f1\"] (train@1-1)"
+      ]
+    },
+    {
+      "name": "eval.metrics",
+      "short": "metrics",
+      "value": "[\"em\", \"f1\"]",
+      "unit": "ratio",
+      "target": "eval",
+      "source_kind": "config",
+      "locator": "train@1-1",
+      "status": "conflict",
+      "conflict_with": [
+        "eval.metrics=em, f1（exact match 与 token-level F1） (eval@3-3)"
+      ]
+    },
+    {
+      "name": "eval.reporting",
+      "short": "reporting",
+      "value": "点估计，不报置信区间（单次运行）",
+      "unit": "",
+      "target": "eval",
+      "source_kind": "record",
+      "locator": "eval@6-6",
+      "status": "sourced"
+    },
+    {
+      "name": "eval.test_protocol",
+      "short": "test_protocol",
+      "value": "test 划分只评测一次；best checkpoint 按 val_f1 选择",
+      "unit": "",
+      "target": "eval",
+      "source_kind": "record",
+      "locator": "eval@4-4",
+      "status": "sourced"
+    },
+    {
+      "name": "model.dropout",
+      "short": "dropout",
+      "value": "0.1",
+      "unit": "",
+      "target": "model",
+      "source_kind": "config",
+      "locator": "train@7-7",
+      "status": "sourced"
+    },
+    {
+      "name": "model.heads",
+      "short": "heads",
+      "value": "4",
+      "unit": "",
+      "target": "model",
+      "source_kind": "config",
+      "locator": "train@6-6",
+      "status": "sourced"
+    },
+    {
+      "name": "model.hidden_dim",
+      "short": "hidden_dim",
+      "value": "128",
+      "unit": "",
+      "target": "model",
+      "source_kind": "config",
+      "locator": "train@4-4",
+      "status": "sourced"
+    },
+    {
+      "name": "model.layers",
+      "short": "layers",
+      "value": "3",
+      "unit": "",
+      "target": "model",
+      "source_kind": "config",
+      "locator": "train@5-5",
+      "status": "sourced"
+    },
+    {
+      "name": "model.name",
+      "short": "name",
+      "value": "gat-compact",
+      "unit": "",
+      "target": "model",
+      "source_kind": "config",
+      "locator": "train@3-3",
+      "status": "sourced"
+    },
+    {
+      "name": "log.lr",
+      "short": "lr",
+      "value": "0.0001",
+      "unit": "",
+      "target": "train",
+      "source_kind": "log",
+      "locator": "run_train@2-2",
+      "status": "conflict",
+      "note": "override",
+      "conflict_with": [
+        "train.lr=0.0003 (train@10-10)"
+      ]
+    },
+    {
+      "name": "train.batch_size",
+      "short": "batch_size",
+      "value": "32",
+      "unit": "",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@12-12",
+      "status": "sourced"
+    },
+    {
+      "name": "train.early_stop_patience",
+      "short": "early_stop_patience",
+      "value": "8",
+      "unit": "",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@14-14",
+      "status": "sourced"
+    },
+    {
+      "name": "train.lr",
+      "short": "lr",
+      "value": "0.0003",
+      "unit": "",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@10-10",
+      "status": "conflict",
+      "conflict_with": [
+        "log.lr=0.0001 (run_train@2-2)"
+      ]
+    },
+    {
+      "name": "train.max_epochs",
+      "short": "max_epochs",
+      "value": "60",
+      "unit": "epoch",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@13-13",
+      "status": "sourced"
+    },
+    {
+      "name": "train.optimizer",
+      "short": "optimizer",
+      "value": "adamw",
+      "unit": "",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@9-9",
+      "status": "sourced"
+    },
+    {
+      "name": "train.seed",
+      "short": "seed",
+      "value": "20260214",
+      "unit": "",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@15-15",
+      "status": "sourced"
+    },
+    {
+      "name": "train.weight_decay",
+      "short": "weight_decay",
+      "value": "0.01",
+      "unit": "",
+      "target": "train",
+      "source_kind": "config",
+      "locator": "train@11-11",
+      "status": "sourced"
+    }
+  ],
+  "sourced_count": 37,
+  "blocked_count": 4,
+  "needs_confirmation": [
+    {
+      "kind": "conflict",
+      "param": "lr",
+      "detail": "材料给出多个取值：0.0001 (run_train@2-2), 0.0003 (train@10-10)",
+      "question": "lr 应以哪个来源为准？请作者确认后替换正文。",
+      "locators": [
+        "run_train@2-2",
+        "train@10-10"
+      ]
+    },
+    {
+      "kind": "conflict",
+      "param": "metrics",
+      "detail": "材料给出多个取值：em\", \"f1 (eval@3-3), em, f1 (train@1-1)",
+      "question": "metrics 应以哪个来源为准？请作者确认后替换正文。",
+      "locators": [
+        "eval@3-3",
+        "train@1-1"
+      ]
+    }
+  ]
+}

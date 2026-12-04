@@ -1,0 +1,32 @@
+# runtime contract (pinned image: scientific-python)
+image: scientific-python
+entry: scripts/run_all.py
+args:
+  - --input /input            # case.json + task.md + 材料文件
+  - --work /app/work
+  - --out /app/output         # 产物 + result.json（含 output_contract 全部字段与 case_id）
+  - --built-at <fixed>        # 固定后两次运行逐字节一致
+
+dependencies: stdlib-only     # 不需要 pip install；见 Dockerfile.txt 与 requirements.txt
+runtime:
+  python: ">=3.9"
+outputs:
+  - methods-experiments.md    # 章节草稿（3.1–3.7，可编辑）
+  - params.table.md           # 参数表 markdown 视图
+  - params.table.json         # 参数表数据（含状态与定位）
+  - evidence-map.json         # 事实与来源映射（claims）
+  - qa-report.json            # 审计逐项结果
+  - result.json               # 结果契约
+  - SHA256SUMS(.txt)          # 全部产物的哈希（运行时名 SHA256SUMS，随包以 .txt 后缀提交过资源白名单）
+package_check:
+  command: python src/reproduce.py
+  expect: "10/10 rows passed"         # 预算 / 语法 / 两次运行一致 / 示例一致 / selfcheck / 基线
+selfcheck:
+  command: python scripts/selfcheck.py --input examples/demo-case/input
+  expect: "17/17 checks passed"       # 审计重放 + 篡改负例
+
+budget:
+  files: 50                  # 平台静态资源上限
+  file_bytes: 500KB
+  total_bytes: 2MB
+  types_allowlist: [".md", ".json", ".py", ".yaml", ".txt", ".csv"]

@@ -1,0 +1,567 @@
+{
+  "claims": [
+    {
+      "id": "claim-001",
+      "section": "3.2 环境与软件版本",
+      "text": "env.commit",
+      "value": "8f4c21e (github.com/lab/graphqa, tag paper-v1)",
+      "param": "env.commit",
+      "locator": "env@8-8",
+      "derived": false
+    },
+    {
+      "id": "claim-002",
+      "section": "3.2 环境与软件版本",
+      "text": "env.cuda",
+      "value": "12.1",
+      "param": "env.cuda",
+      "locator": "env@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-003",
+      "section": "3.2 环境与软件版本",
+      "text": "env.gpu",
+      "value": "nvidia rtx a6000 (48 gb)",
+      "param": "env.gpu",
+      "locator": "env@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-004",
+      "section": "3.2 环境与软件版本",
+      "text": "env.os",
+      "value": "ubuntu 22.04",
+      "param": "env.os",
+      "locator": "env@7-7",
+      "derived": false
+    },
+    {
+      "id": "claim-005",
+      "section": "3.2 环境与软件版本",
+      "text": "env.python",
+      "value": "3.11.9",
+      "param": "env.python",
+      "locator": "env@2-2",
+      "derived": false
+    },
+    {
+      "id": "claim-006",
+      "section": "3.2 环境与软件版本",
+      "text": "env.torch",
+      "value": "2.3.1+cu121",
+      "param": "env.torch",
+      "locator": "env@3-3",
+      "derived": false
+    },
+    {
+      "id": "claim-007",
+      "section": "3.2 环境与软件版本",
+      "text": "env.torch-geometric",
+      "value": "2.5.3",
+      "param": "env.torch-geometric",
+      "locator": "env@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-008",
+      "section": "3.2 训练与评测条件",
+      "text": "eval.baseline",
+      "value": "gat-full-v2.1",
+      "param": "eval.baseline",
+      "locator": "train@26-26",
+      "derived": false
+    },
+    {
+      "id": "claim-009",
+      "section": "3.2 训练与评测条件",
+      "text": "eval.eval_gpu",
+      "value": "nvidia rtx a6000 (48 gb)",
+      "param": "eval.eval_gpu",
+      "locator": "eval@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-010",
+      "section": "3.2 训练与评测条件",
+      "text": "eval.reporting",
+      "value": "点估计，不报置信区间（单次运行）",
+      "param": "eval.reporting",
+      "locator": "eval@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-011",
+      "section": "3.2 训练与评测条件",
+      "text": "eval.test_protocol",
+      "value": "test 划分只评测一次；best checkpoint 按 val_f1 选择",
+      "param": "eval.test_protocol",
+      "locator": "eval@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-012",
+      "section": "3.3 参数配置（表）",
+      "text": "data.dataset",
+      "value": "graphqa-mix",
+      "param": "data.dataset",
+      "locator": "train@17-17",
+      "derived": false
+    },
+    {
+      "id": "claim-013",
+      "section": "3.3 参数配置（表）",
+      "text": "data.max_nodes",
+      "value": "500",
+      "param": "data.max_nodes",
+      "locator": "train@22-22",
+      "derived": false
+    },
+    {
+      "id": "claim-014",
+      "section": "3.3 参数配置（表）",
+      "text": "data.test_ratio",
+      "value": "0.2",
+      "param": "data.test_ratio",
+      "locator": "train@21-21",
+      "derived": false
+    },
+    {
+      "id": "claim-015",
+      "section": "3.3 参数配置（表）",
+      "text": "data.text_encoder",
+      "value": "sentence-bert-base",
+      "param": "data.text_encoder",
+      "locator": "train@23-23",
+      "derived": false
+    },
+    {
+      "id": "claim-016",
+      "section": "3.3 参数配置（表）",
+      "text": "data.train_ratio",
+      "value": "0.7",
+      "param": "data.train_ratio",
+      "locator": "train@19-19",
+      "derived": false
+    },
+    {
+      "id": "claim-017",
+      "section": "3.3 参数配置（表）",
+      "text": "data.val_ratio",
+      "value": "0.1",
+      "param": "data.val_ratio",
+      "locator": "train@20-20",
+      "derived": false
+    },
+    {
+      "id": "claim-018",
+      "section": "3.3 参数配置（表）",
+      "text": "data.version",
+      "value": "v1.3",
+      "param": "data.version",
+      "locator": "train@18-18",
+      "derived": false
+    },
+    {
+      "id": "claim-019",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.下载",
+      "value": "python scripts/download.py --dataset graphqa-mix --version v1.3",
+      "param": "dataset.下载",
+      "locator": "dataset@8-8",
+      "derived": false
+    },
+    {
+      "id": "claim-020",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.划分",
+      "value": "0.7 / 0.1 / 0.2（train / val / test，按随机种子 20260214 划分）",
+      "param": "dataset.划分",
+      "locator": "dataset@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-021",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.名称",
+      "value": "graphqa-mix",
+      "param": "dataset.名称",
+      "locator": "dataset@3-3",
+      "derived": false
+    },
+    {
+      "id": "claim-022",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.版本",
+      "value": "v1.3",
+      "param": "dataset.版本",
+      "locator": "dataset@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-023",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.版本说明",
+      "value": "v1.2 与 v1.3 的差异为问答模板去重；论文全部结果基于 v1.3",
+      "param": "dataset.版本说明",
+      "locator": "dataset@10-10",
+      "derived": false
+    },
+    {
+      "id": "claim-024",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.规模",
+      "value": "48000 questions / 12000 graphs",
+      "param": "dataset.规模",
+      "locator": "dataset@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-025",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.许可",
+      "value": "cc-by-4.0",
+      "param": "dataset.许可",
+      "locator": "dataset@9-9",
+      "derived": false
+    },
+    {
+      "id": "claim-026",
+      "section": "3.3 参数配置（表）",
+      "text": "dataset.预处理",
+      "value": "文本截断 256 tokens；图截断 max_nodes 500；去重后入库",
+      "param": "dataset.预处理",
+      "locator": "dataset@7-7",
+      "derived": false
+    },
+    {
+      "id": "claim-027",
+      "section": "3.3 参数配置（表）",
+      "text": "env.commit",
+      "value": "8f4c21e (github.com/lab/graphqa, tag paper-v1)",
+      "param": "env.commit",
+      "locator": "env@8-8",
+      "derived": false
+    },
+    {
+      "id": "claim-028",
+      "section": "3.3 参数配置（表）",
+      "text": "env.cuda",
+      "value": "12.1",
+      "param": "env.cuda",
+      "locator": "env@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-029",
+      "section": "3.3 参数配置（表）",
+      "text": "env.gpu",
+      "value": "nvidia rtx a6000 (48 gb)",
+      "param": "env.gpu",
+      "locator": "env@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-030",
+      "section": "3.3 参数配置（表）",
+      "text": "env.os",
+      "value": "ubuntu 22.04",
+      "param": "env.os",
+      "locator": "env@7-7",
+      "derived": false
+    },
+    {
+      "id": "claim-031",
+      "section": "3.3 参数配置（表）",
+      "text": "env.python",
+      "value": "3.11.9",
+      "param": "env.python",
+      "locator": "env@2-2",
+      "derived": false
+    },
+    {
+      "id": "claim-032",
+      "section": "3.3 参数配置（表）",
+      "text": "env.torch",
+      "value": "2.3.1+cu121",
+      "param": "env.torch",
+      "locator": "env@3-3",
+      "derived": false
+    },
+    {
+      "id": "claim-033",
+      "section": "3.3 参数配置（表）",
+      "text": "env.torch-geometric",
+      "value": "2.5.3",
+      "param": "env.torch-geometric",
+      "locator": "env@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-034",
+      "section": "3.3 参数配置（表）",
+      "text": "eval.baseline",
+      "value": "gat-full-v2.1",
+      "param": "eval.baseline",
+      "locator": "train@26-26",
+      "derived": false
+    },
+    {
+      "id": "claim-035",
+      "section": "3.3 参数配置（表）",
+      "text": "eval.eval_gpu",
+      "value": "nvidia rtx a6000 (48 gb)",
+      "param": "eval.eval_gpu",
+      "locator": "eval@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-036",
+      "section": "3.3 参数配置（表）",
+      "text": "eval.reporting",
+      "value": "点估计，不报置信区间（单次运行）",
+      "param": "eval.reporting",
+      "locator": "eval@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-037",
+      "section": "3.3 参数配置（表）",
+      "text": "eval.test_protocol",
+      "value": "test 划分只评测一次；best checkpoint 按 val_f1 选择",
+      "param": "eval.test_protocol",
+      "locator": "eval@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-038",
+      "section": "3.3 参数配置（表）",
+      "text": "model.dropout",
+      "value": "0.1",
+      "param": "model.dropout",
+      "locator": "train@7-7",
+      "derived": false
+    },
+    {
+      "id": "claim-039",
+      "section": "3.3 参数配置（表）",
+      "text": "model.heads",
+      "value": "4",
+      "param": "model.heads",
+      "locator": "train@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-040",
+      "section": "3.3 参数配置（表）",
+      "text": "model.hidden_dim",
+      "value": "128",
+      "param": "model.hidden_dim",
+      "locator": "train@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-041",
+      "section": "3.3 参数配置（表）",
+      "text": "model.layers",
+      "value": "3",
+      "param": "model.layers",
+      "locator": "train@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-042",
+      "section": "3.3 参数配置（表）",
+      "text": "model.name",
+      "value": "gat-compact",
+      "param": "model.name",
+      "locator": "train@3-3",
+      "derived": false
+    },
+    {
+      "id": "claim-043",
+      "section": "3.3 参数配置（表）",
+      "text": "train.batch_size",
+      "value": "32",
+      "param": "train.batch_size",
+      "locator": "train@12-12",
+      "derived": false
+    },
+    {
+      "id": "claim-044",
+      "section": "3.3 参数配置（表）",
+      "text": "train.early_stop_patience",
+      "value": "8",
+      "param": "train.early_stop_patience",
+      "locator": "train@14-14",
+      "derived": false
+    },
+    {
+      "id": "claim-045",
+      "section": "3.3 参数配置（表）",
+      "text": "train.max_epochs",
+      "value": "60",
+      "param": "train.max_epochs",
+      "locator": "train@13-13",
+      "derived": false
+    },
+    {
+      "id": "claim-046",
+      "section": "3.3 参数配置（表）",
+      "text": "train.optimizer",
+      "value": "adamw",
+      "param": "train.optimizer",
+      "locator": "train@9-9",
+      "derived": false
+    },
+    {
+      "id": "claim-047",
+      "section": "3.3 参数配置（表）",
+      "text": "train.seed",
+      "value": "20260214",
+      "param": "train.seed",
+      "locator": "train@15-15",
+      "derived": false
+    },
+    {
+      "id": "claim-048",
+      "section": "3.3 参数配置（表）",
+      "text": "train.weight_decay",
+      "value": "0.01",
+      "param": "train.weight_decay",
+      "locator": "train@11-11",
+      "derived": false
+    },
+    {
+      "id": "claim-049",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.名称",
+      "value": "graphqa-mix",
+      "param": "dataset.名称",
+      "locator": "dataset@3-3",
+      "derived": false
+    },
+    {
+      "id": "claim-050",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.版本",
+      "value": "v1.3",
+      "param": "dataset.版本",
+      "locator": "dataset@4-4",
+      "derived": false
+    },
+    {
+      "id": "claim-051",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.规模",
+      "value": "48000 questions / 12000 graphs",
+      "param": "dataset.规模",
+      "locator": "dataset@5-5",
+      "derived": false
+    },
+    {
+      "id": "claim-052",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.划分",
+      "value": "0.7 / 0.1 / 0.2（train / val / test，按随机种子 20260214 划分）",
+      "param": "dataset.划分",
+      "locator": "dataset@6-6",
+      "derived": false
+    },
+    {
+      "id": "claim-053",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.预处理",
+      "value": "文本截断 256 tokens；图截断 max_nodes 500；去重后入库",
+      "param": "dataset.预处理",
+      "locator": "dataset@7-7",
+      "derived": false
+    },
+    {
+      "id": "claim-054",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.下载",
+      "value": "python scripts/download.py --dataset graphqa-mix --version v1.3",
+      "param": "dataset.下载",
+      "locator": "dataset@8-8",
+      "derived": false
+    },
+    {
+      "id": "claim-055",
+      "section": "3.4 数据集与划分",
+      "text": "dataset.许可",
+      "value": "cc-by-4.0",
+      "param": "dataset.许可",
+      "locator": "dataset@9-9",
+      "derived": false
+    },
+    {
+      "id": "claim-056",
+      "section": "3.5 对照实验",
+      "text": "eval.baseline",
+      "value": "gat-full-v2.1",
+      "param": "eval.baseline",
+      "locator": "train@26-26",
+      "derived": false
+    },
+    {
+      "id": "claim-057",
+      "section": "3.6 限制条件（引文）",
+      "text": "limits.quote",
+      "value": "- 基线数字取自实验室早期报告，其硬件为 v100；与本报告的 rtx a6000 不一致，待确认",
+      "param": "limits.quote",
+      "locator": "records@37-37",
+      "derived": false
+    },
+    {
+      "id": "claim-058",
+      "section": "3.6 限制条件（引文）",
+      "text": "limits.quote",
+      "value": "## 注意事项",
+      "param": "limits.quote",
+      "locator": "records@44-44",
+      "derived": false
+    },
+    {
+      "id": "claim-059",
+      "section": "3.6 限制条件（引文）",
+      "text": "limits.quote",
+      "value": "- run 20260301-b 以 lr=0.001 训练发散，已排除，不进入任何表格",
+      "param": "limits.quote",
+      "locator": "records@45-45",
+      "derived": false
+    },
+    {
+      "id": "claim-060",
+      "section": "3.6 限制条件（引文）",
+      "text": "limits.quote",
+      "value": "- 日志中的 override lr: 0.0001 与 train.yaml 的 0.0003 冲突，正文取值待确认",
+      "param": "limits.quote",
+      "locator": "records@46-46",
+      "derived": false
+    }
+  ],
+  "gaps": [],
+  "conflicts": [
+    {
+      "kind": "conflict",
+      "param": "lr",
+      "detail": "材料给出多个取值：0.0001 (run_train@2-2), 0.0003 (train@10-10)",
+      "question": "lr 应以哪个来源为准？请作者确认后替换正文。",
+      "locators": [
+        "run_train@2-2",
+        "train@10-10"
+      ]
+    },
+    {
+      "kind": "conflict",
+      "param": "metrics",
+      "detail": "材料给出多个取值：em\", \"f1 (eval@3-3), em, f1 (train@1-1)",
+      "question": "metrics 应以哪个来源为准？请作者确认后替换正文。",
+      "locators": [
+        "eval@3-3",
+        "train@1-1"
+      ]
+    }
+  ]
+}

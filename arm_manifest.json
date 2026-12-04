@@ -1,0 +1,199 @@
+{
+  "arm_version": "1.0",
+  "paper": {
+    "title": "写作09｜方法与实验章节写作",
+    "challenge_id": "product-arena-05-64faa4a2",
+    "target_claims": [
+      "写得全：六类要素（步骤/设置/参数/数据集/对照/复现与限制）覆盖或显式缺口",
+      "写得准：正文数值全部经参数表回溯到材料定位，冲突不取舍",
+      "做得着：复现清单六项齐全且逐项带来源",
+      "说得住：限制条件逐条引用材料原文，缺口与追问显式列出"
+    ]
+  },
+  "entrypoint": "scripts/run_all.py",
+  "entrypoint_args": [
+    "--input",
+    "examples/demo-case/input",
+    "--work",
+    ".t/work",
+    "--out",
+    "examples/demo-case/output",
+    "--built-at",
+    "2026-12-04T00:00:00Z"
+  ],
+  "execution": {
+    "log_path": "results/run.txt",
+    "exit_code": 0,
+    "ran_at": "2026-12-04T00:00:00Z",
+    "ran_by": "agent:paper-methods-experiments-writer",
+    "wall_time_s": 0.9,
+    "artifacts": [
+      {
+        "id": "methods-experiments-md",
+        "path": "examples/demo-case/output/methods-experiments.md",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "9adc5618949dde605a8118cb9172843e0c7484d9a1db6e524886cbf1216d3a1c",
+        "bytes": 9461
+      },
+      {
+        "id": "params-table-md",
+        "path": "examples/demo-case/output/params.table.md",
+        "type": "table",
+        "format": "txt",
+        "checksum_sha256": "fde18ccc1cb00011d98e5d3a8cf3230d6f62c43a4a8c859f8e91fd5dabc25038",
+        "bytes": 3671
+      },
+      {
+        "id": "params-table-json",
+        "path": "examples/demo-case/output/params.table.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "857ac87b3eafc8ccc6a21e3a1f362ca5b376bed5469987ddfeecf10a25a704cf",
+        "bytes": 11031
+      },
+      {
+        "id": "evidence-map-json",
+        "path": "examples/demo-case/output/evidence-map.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "443e1c877ca0477a9598c7bb7511ba7a0c337fba9f369211c8aec2d2e0931975",
+        "bytes": 15376
+      },
+      {
+        "id": "qa-report-json",
+        "path": "examples/demo-case/output/qa-report.json",
+        "type": "table",
+        "format": "json",
+        "checksum_sha256": "967f5a28314fbe8371a9abd9149889495ac8ad12c7d7b80d0db431f5b1b45345",
+        "bytes": 3000
+      },
+      {
+        "id": "result-json",
+        "path": "examples/demo-case/output/result.json",
+        "type": "data",
+        "format": "json",
+        "checksum_sha256": "a853ced245165070987674d295351dd871036fb598498490dd174dcfccc061a9",
+        "bytes": 4706
+      },
+      {
+        "id": "sha256sums-txt",
+        "path": "examples/demo-case/output/SHA256SUMS.txt",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "2550df25d2bc7a31341e5218b880248bc4fa5ab0f8982f8ee9051ccabf2977a7",
+        "bytes": 159
+      },
+      {
+        "id": "case-json",
+        "path": "examples/demo-case/input/case.json",
+        "type": "config",
+        "format": "json",
+        "checksum_sha256": "0af43178ad5a923c2ffdb4e1d9f0e7e95724c3680a7768518eabd6d77a572001",
+        "bytes": 808
+      },
+      {
+        "id": "task-md",
+        "path": "examples/demo-case/input/task.md",
+        "type": "spec",
+        "format": "txt",
+        "checksum_sha256": "37a32410b5644d5f9e701c534ef68117af2fa39dbf0d4d8c13d06a7a72d3c25d",
+        "bytes": 1364
+      },
+      {
+        "id": "train-yaml",
+        "path": "examples/demo-case/input/train.yaml",
+        "type": "config",
+        "format": "txt",
+        "checksum_sha256": "e50f151745dbbe15f4f3a9495928e412624a29b26a73e677f32c4389b75f1ef5",
+        "bytes": 459
+      },
+      {
+        "id": "env-txt",
+        "path": "examples/demo-case/input/env.txt",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "569db7584670a83ee5138f629c8118fba7bac9750d879ad6d20eaa290794d91d",
+        "bytes": 218
+      },
+      {
+        "id": "run-train-txt",
+        "path": "examples/demo-case/input/run_train.txt",
+        "type": "log",
+        "format": "txt",
+        "checksum_sha256": "fbb89fdda69216f574ad52dd17e8a800030a9a785ef1e228acd7bad7132ea378",
+        "bytes": 528
+      },
+      {
+        "id": "dataset-md",
+        "path": "examples/demo-case/input/dataset.md",
+        "type": "spec",
+        "format": "txt",
+        "checksum_sha256": "c517ea9496ec86a18ac9c34370a35a013cd8c9e08f7e95b06383992022089545",
+        "bytes": 445
+      },
+      {
+        "id": "records-md",
+        "path": "examples/demo-case/input/records.md",
+        "type": "data",
+        "format": "txt",
+        "checksum_sha256": "886d967e1f0f757e8bb9896a34e203a68c00ae65cd56db3b7ec392ce14453e38",
+        "bytes": 2134
+      },
+      {
+        "id": "eval-txt",
+        "path": "examples/demo-case/input/eval.txt",
+        "type": "spec",
+        "format": "txt",
+        "checksum_sha256": "d7109e96fdf8eeba715718b4f6b8f07e205f60be9b40ca60cfd1f2df37f05df5",
+        "bytes": 241
+      }
+    ],
+    "note": "run.txt 为一次真实运行的日志（exit 0）；决策记录在 evidence-map 与 qa-report"
+  },
+  "skills": {
+    "name": "methods-experiments-writer",
+    "language": "python (stdlib only)",
+    "modules": [
+      "matlib",
+      "extract",
+      "params",
+      "draft",
+      "methodaudit",
+      "run_all",
+      "selfcheck",
+      "baseline",
+      "reproduce",
+      "write_trace"
+    ],
+    "execution": "results/run.txt 为一次真实运行，exit 0",
+    "inputs": "材料目录（case.json + task.md + 配置/日志/数据说明/记录/协议）",
+    "outputs": "六类要素章节草稿 + 参数表 + 证据映射 + qa + result.json"
+  },
+  "qa": {
+    "audit_checks": 15,
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "params_sourced": 37,
+    "params_blocked": 4,
+    "claims": 60,
+    "gaps": 0,
+    "selfcheck": "17/17 checks passed (audit replay + 14 tampers)",
+    "reproduce": "10/10 rows passed (budget/utf-8/syntax/determinism/example/selfcheck/baseline)"
+  },
+  "evidence_map": {
+    "claims": 60,
+    "path": "examples/demo-case/output/evidence-map.json",
+    "note": "每条 claim 带 file@line 定位，审计双向取证"
+  },
+  "trace": {
+    "files": [],
+    "step_count": 19,
+    "note": "trace 由 src/write_trace.py 生成到包外路径，随提交命令 --trace 上传（平台资源类型白名单）"
+  },
+  "evidence-map": {
+    "evidence": "examples/demo-case/output/evidence-map.json",
+    "qa": "examples/demo-case/output/qa-report.json",
+    "sources": "examples/demo-case/input/（8 个材料文件）"
+  }
+}

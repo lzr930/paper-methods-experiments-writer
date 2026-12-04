@@ -1,0 +1,26 @@
+# training configuration (paper run)
+model:
+  name: gat-compact
+  hidden_dim: 128
+  layers: 3
+  heads: 4
+  dropout: 0.1
+train:
+  optimizer: adamw
+  lr: 0.0003
+  weight_decay: 0.01
+  batch_size: 32
+  max_epochs: 60
+  early_stop_patience: 8
+  seed: 20260214
+data:
+  dataset: graphqa-mix
+  version: v1.3
+  train_ratio: 0.7
+  val_ratio: 0.1
+  test_ratio: 0.2
+  max_nodes: 500
+  text_encoder: sentence-bert-base
+eval:
+  metrics: [em, f1]
+  baseline: gat-full-v2.1

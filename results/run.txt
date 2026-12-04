@@ -1,0 +1,18 @@
+PASS COVER_SIX                        written=['controls', 'datasets', 'params', 'repro_limits', 'setup', 'steps'] missing-with-gap-note=[]
+PASS NUMBERS_TRACED                   40 literals, 0 uncovered
+PASS CLAIM_LOCATORS_RESOLVE           60 claims checked
+PASS CLAIMS_QUOTE_MATERIAL            60 round-trips
+PASS NO_BLOCKED_VALUES_IN_PROSE       4 blocked rows
+PASS STEPS_ORDERED                    6 steps, contiguous=True, with-fields=6/6
+PASS SETUP_SEPARATED                  env subsection=True conditions subsection=True
+PASS REPRO_COMPLETE                   items=['代码版本', '环境', '命令', '随机种子', '数据获取', '重复次数'] missing=none
+PASS LIMITS_CONCRETE                  4 material-quoted limitations
+PASS BASELINE_VERSIONED               3/3 control statements quoted with locator
+PASS GAPS_EXPLICIT                    block=True confirmations=2 gaps=0
+PASS PARAM_LOCATORS_RESOLVE           41 rows
+PASS DATASET_SPEC                     fields=['下载', '划分', '名称', '版本', '版本说明', '规模', '许可', '预处理'] missing=none section-present=True
+PASS OUTPUTS_WRITTEN                  4 artefacts
+PASS MARKDOWN_SHAPE                   sections=[1, 2, 3, 4, 5, 6, 7] table-cols=[8]
+params: 37 sourced / 4 blocked | claims: 60 | audit: 15 checks, 0 error, 0 warning
+status: success | 6 outputs | missing contract keys: none
+exit=0

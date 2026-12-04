@@ -1,0 +1,212 @@
+{
+  "case_id": "demo-graphqa-compact-2026",
+  "status": "success",
+  "built_at": "2026-12-04T00:00:00Z",
+  "section": "方法与实验",
+  "manuscript": {
+    "path": "methods-experiments.md",
+    "bytes": 9461,
+    "sha256": "9adc5618949dde605a8118cb9172843e0c7484d9a1db6e524886cbf1216d3a1c"
+  },
+  "parameter_table": {
+    "path": "params.table.json",
+    "sourced": 37,
+    "blocked": 4
+  },
+  "evidence_map": {
+    "path": "evidence-map.json",
+    "claims": 60
+  },
+  "boundaries": {
+    "coverage": {
+      "steps": "written",
+      "setup": "written",
+      "params": "written",
+      "datasets": "written",
+      "controls": "written",
+      "repro_limits": "written"
+    },
+    "gaps": [],
+    "needs_confirmation": [
+      {
+        "kind": "conflict",
+        "param": "lr",
+        "detail": "材料给出多个取值：0.0001 (run_train@2-2), 0.0003 (train@10-10)",
+        "question": "lr 应以哪个来源为准？请作者确认后替换正文。",
+        "locators": [
+          "run_train@2-2",
+          "train@10-10"
+        ]
+      },
+      {
+        "kind": "conflict",
+        "param": "metrics",
+        "detail": "材料给出多个取值：em\", \"f1 (eval@3-3), em, f1 (train@1-1)",
+        "question": "metrics 应以哪个来源为准？请作者确认后替换正文。",
+        "locators": [
+          "eval@3-3",
+          "train@1-1"
+        ]
+      }
+    ],
+    "note": "正文只含 sourced 取值；冲突与缺口在需人工确认节，可继续编辑。"
+  },
+  "uncertainty": [
+    {
+      "kind": "conflict",
+      "about": "lr",
+      "detail": "材料给出多个取值：0.0001 (run_train@2-2), 0.0003 (train@10-10)",
+      "locators": [
+        "run_train@2-2",
+        "train@10-10"
+      ]
+    },
+    {
+      "kind": "conflict",
+      "about": "metrics",
+      "detail": "材料给出多个取值：em\", \"f1 (eval@3-3), em, f1 (train@1-1)",
+      "locators": [
+        "eval@3-3",
+        "train@1-1"
+      ]
+    }
+  ],
+  "changes": [
+    {
+      "step": "discover",
+      "note": "6 material files"
+    },
+    {
+      "step": "extract",
+      "note": "41 params, 6 steps, 4 limits"
+    },
+    {
+      "step": "params",
+      "note": "37 sourced / 4 blocked"
+    },
+    {
+      "step": "draft",
+      "note": "60 claims, 0 gaps"
+    },
+    {
+      "step": "audit",
+      "note": "15 checks, 0 error, 0 warning"
+    }
+  ],
+  "qa": {
+    "audit_errors": 0,
+    "audit_warnings": 0,
+    "audit_total": 15
+  },
+  "actions": [
+    {
+      "step": "discover",
+      "note": "6 material files"
+    },
+    {
+      "step": "extract",
+      "note": "41 params, 6 steps, 4 limits"
+    },
+    {
+      "step": "params",
+      "note": "37 sourced / 4 blocked"
+    },
+    {
+      "step": "draft",
+      "note": "60 claims, 0 gaps"
+    },
+    {
+      "step": "audit",
+      "note": "15 checks, 0 error, 0 warning"
+    }
+  ],
+  "pipeline": [
+    "discover",
+    "extract",
+    "params",
+    "draft",
+    "audit",
+    "assemble"
+  ],
+  "outputs": [
+    {
+      "name": "evidence-map.json",
+      "bytes": 15376,
+      "sha256": "443e1c877ca0477a9598c7bb7511ba7a0c337fba9f369211c8aec2d2e0931975"
+    },
+    {
+      "name": "methods-experiments.md",
+      "bytes": 9461,
+      "sha256": "9adc5618949dde605a8118cb9172843e0c7484d9a1db6e524886cbf1216d3a1c"
+    },
+    {
+      "name": "params.table.json",
+      "bytes": 11031,
+      "sha256": "857ac87b3eafc8ccc6a21e3a1f362ca5b376bed5469987ddfeecf10a25a704cf"
+    },
+    {
+      "name": "params.table.md",
+      "bytes": 3671,
+      "sha256": "fde18ccc1cb00011d98e5d3a8cf3230d6f62c43a4a8c859f8e91fd5dabc25038"
+    },
+    {
+      "name": "qa-report.json",
+      "bytes": 3000,
+      "sha256": "967f5a28314fbe8371a9abd9149889495ac8ad12c7d7b80d0db431f5b1b45345"
+    }
+  ],
+  "sources": [
+    {
+      "source_id": "dataset",
+      "info": {
+        "path": "dataset.md",
+        "kind": "dataset_card",
+        "lines": 11
+      }
+    },
+    {
+      "source_id": "env",
+      "info": {
+        "path": "env.txt",
+        "kind": "environment",
+        "lines": 9
+      }
+    },
+    {
+      "source_id": "eval",
+      "info": {
+        "path": "eval.txt",
+        "kind": "record",
+        "lines": 7
+      }
+    },
+    {
+      "source_id": "records",
+      "info": {
+        "path": "records.md",
+        "kind": "record",
+        "lines": 49
+      }
+    },
+    {
+      "source_id": "run_train",
+      "info": {
+        "path": "run_train.txt",
+        "kind": "log",
+        "lines": 13
+      }
+    },
+    {
+      "source_id": "train",
+      "info": {
+        "path": "train.yaml",
+        "kind": "config",
+        "lines": 27
+      }
+    }
+  ],
+  "qa_report": {
+    "contract_field": "qa_report",
+    "note": "see outputs"
+  }
+}

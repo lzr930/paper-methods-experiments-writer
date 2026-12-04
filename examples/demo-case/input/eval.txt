@@ -1,0 +1,6 @@
+# 评测协议
+
+metrics: em, f1（exact match 与 token-level F1）
+test_protocol: test 划分只评测一次；best checkpoint 按 val_f1 选择
+eval_gpu: nvidia rtx a6000 (48 gb)
+reporting: 点估计，不报置信区间（单次运行）
